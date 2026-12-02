@@ -68,7 +68,7 @@ _render_packages() {
   printf '| --- | --- | --- | --- |\n'
 
   if [[ ${#versions[@]} -eq 0 ]]; then
-    printf '| _none yet_ | — | — | — |\n'
+    printf '| _none yet_ | - | - | - |\n'
     return 0
   fi
 

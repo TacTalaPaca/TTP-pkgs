@@ -4,6 +4,9 @@ repo/
 # Local drop zone for build artifacts.
 pkgs/
 
+# Retired packages. Kept locally, never published.
+legacy/
+
 # Local scratch space
 .tmp/
 *.log

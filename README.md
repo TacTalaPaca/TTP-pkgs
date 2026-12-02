@@ -138,13 +138,16 @@ sudo pacman -Syu
 <!-- PACKAGES:START -->
 | Package | Latest | Available versions | Formats |
 | --- | --- | --- | --- |
-| `firegila` | **`1.5`** | `1.5`, `1.4`, `1.3`, `1.2`, `1.1` | deb, rpm, arch |
-| `verbaq` | **`1.3`** | `1.3`, `1.2`, `1.1` | deb, rpm, arch |
+| `varanis` | **`2.0`** | `2.0` | deb, rpm, arch |
+| `verbaq` | **`1.3`** | `1.3`, `1.2` | deb, rpm, arch |
 <!-- PACKAGES:END -->
+
+Firegila 1.x is retired from this repository. Its old releases remain on the
+TTP-browser GitHub release page.
 
 These are normal system packages. Install one with your package manager.
 `<package>` is a placeholder; use the name from the table (for example,
-`firegila`):
+`varanis`):
 
 ```bash
 sudo apt install <package>        # Debian-based

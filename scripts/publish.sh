@@ -11,10 +11,13 @@ usage() {
   cat <<EOF
 Usage: $(basename "$0") [options] [PACKAGE_DIR ...]
 
-Copies .deb / .rpm / .pkg.tar.* files from PACKAGE_DIR (default:
-pkgs/<app>/<version>/) into repo/, rebuilds the APT, RPM and pacman
-indexes, signs packages and metadata, regenerates README.md, and optionally
-uploads the repository to Cloudflare R2.
+Copies .deb / .rpm / .pkg.tar.* files from PACKAGE_DIR into repo/, rebuilds
+the APT, RPM and pacman indexes, signs packages and metadata, regenerates
+README.md, and optionally uploads the repository to Cloudflare R2.
+
+With no PACKAGE_DIR, rebuilds repo/ from pkgs/ and keeps the last
+KEEP_VERSIONS versions of each package. The result is a mirror of the active
+pkgs/ tree.
 
 Options:
   --sync       upload repo/ to Cloudflare R2 when done
@@ -24,7 +27,7 @@ Options:
 
 Examples:
   ./scripts/publish.sh
-  ./scripts/publish.sh pkgs/firegila/0.1.3
+  ./scripts/publish.sh pkgs/varanis/2.0
   ./scripts/publish.sh --sync
 EOF
 }
@@ -131,6 +134,11 @@ main() {
     warn "signing disabled (--unsigned): this is for local testing only"
   else
     resolve_key
+  fi
+
+  if [[ ${#sources[@]} -eq 0 && -d "$REPO_DIR" ]]; then
+    log "Rebuilding repository mirror from ${PKGS_DIR#"$ROOT_DIR"/}/"
+    rm -rf "$REPO_DIR"
   fi
 
   ensure_repo_dirs

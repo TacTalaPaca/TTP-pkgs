@@ -10,8 +10,8 @@ ORIGIN="${ORIGIN:-TTP-pkgs}"
 BASE_URL="${BASE_URL:-https://pkgs.tactalapaca.com}"
 
 # How many versions of each package to keep in the published repo.
-# 0 keeps every version.
-KEEP_VERSIONS="${KEEP_VERSIONS:-0}"
+# 2 keeps the latest two. 0 keeps every version.
+KEEP_VERSIONS="${KEEP_VERSIONS:-2}"
 
 # APT layout
 APT_SUITE="${APT_SUITE:-stable}"
