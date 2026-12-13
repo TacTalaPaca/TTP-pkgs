@@ -138,7 +138,7 @@ sudo pacman -Syu
 <!-- PACKAGES:START -->
 | Package | Latest | Available versions | Formats |
 | --- | --- | --- | --- |
-| `varanis` | **`2.1`** | `2.1`, `2.0` | deb, rpm, arch |
+| `varanis` | **`2.2`** | `2.2`, `2.1` | deb, rpm, arch |
 | `verbaq` | **`1.3`** | `1.3`, `1.2` | deb, rpm, arch |
 <!-- PACKAGES:END -->
 
