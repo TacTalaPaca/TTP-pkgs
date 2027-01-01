@@ -11,7 +11,7 @@ Native Linux packages for TacTalaPaca software.
 
 Repository base URL: **https://pkgs.tactalapaca.com**
 
-Source and packaging scripts: **https://github.com/TacTalaPaca/TTP-pkgs** (public)
+Source and packaging scripts: **https://github.com/TacTalaPaca/ttp-pkgs** (public)
 
 ## Compatibility
 
@@ -143,7 +143,7 @@ sudo pacman -Syu
 <!-- PACKAGES:END -->
 
 Firegila 1.x is retired from this repository. Its old releases remain on the
-TTP-browser GitHub release page.
+ttp-varanis GitHub release page.
 
 These are normal system packages. Install one with your package manager.
 `<package>` is a placeholder; use the name from the table (for example,

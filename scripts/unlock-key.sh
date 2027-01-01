@@ -31,8 +31,8 @@ if ! grep -qs '^allow-preset-passphrase' "$AGENT_CONF"; then
 fi
 
 if command -v zenity >/dev/null 2>&1 && [[ -n "${DISPLAY:-}${WAYLAND_DISPLAY:-}" ]]; then
-  PASS="$(zenity --password --title="Unlock TTP-pkgs signing key" \
-    --text="Enter the GPG passphrase for the TTP-pkgs signing key")" \
+  PASS="$(zenity --password --title="Unlock ttp-pkgs signing key" \
+    --text="Enter the GPG passphrase for the ttp-pkgs signing key")" \
     || die "passphrase dialog cancelled"
 else
   read -r -s -p "GPG passphrase: " PASS

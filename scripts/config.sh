@@ -6,7 +6,7 @@
 
 REPO_NAME="${REPO_NAME:-ttp-pkgs}"
 REPO_TITLE="${REPO_TITLE:-TTP pkgs}"
-ORIGIN="${ORIGIN:-TTP-pkgs}"
+ORIGIN="${ORIGIN:-ttp-pkgs}"
 BASE_URL="${BASE_URL:-https://pkgs.tactalapaca.com}"
 
 # How many versions of each package to keep in the published repo.

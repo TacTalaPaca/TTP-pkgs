@@ -26,8 +26,8 @@ _quick_gen_key() {
     || die "no TTY and zenity is unavailable; run this script from a terminal"
 
   local p1 p2
-  p1="$(zenity --password --title="TTP-pkgs signing key" \
-        --text="Choose a passphrase for the TTP-pkgs signing key")" \
+  p1="$(zenity --password --title="ttp-pkgs signing key" \
+        --text="Choose a passphrase for the ttp-pkgs signing key")" \
     || die "passphrase dialog cancelled"
   [[ -n "$p1" ]] || die "passphrase cannot be empty"
 
